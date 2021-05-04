@@ -30,7 +30,7 @@
 - Polkadot 
 - Solana 
 - Stellar
-- Thether
+- Tether
 - Tron
 - USDCoin
 - Uniswap
