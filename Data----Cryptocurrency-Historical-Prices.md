@@ -1,6 +1,6 @@
-**# Link **- https://www.kaggle.com/sudalairajkumar/cryptocurrencypricehistory
+# Link - https://www.kaggle.com/sudalairajkumar/cryptocurrencypricehistory
 
-**# Dataset **
+# Dataset
 - This dataset has one cvs file for for some of the top crypto currencies in the market. 
 - Price history is available on daily basis startig from April 28, 2013.
 - Each cvs file has the following information:
@@ -12,7 +12,7 @@
 6. Volume : Volume of transactions on the given day
 7. Market Cap : Market capitalization in USD
 
-**# Cryptocurrencies Available in the Dataset**
+# Cryptocurrencies Available in the Dataset
 - Aave
 - BinanceCoin
 - Bitcoin 
