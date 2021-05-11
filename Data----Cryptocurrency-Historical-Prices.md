@@ -1,7 +1,8 @@
-# Link 
+# Kaggle Historical Data
+## Link 
 https://www.kaggle.com/sudalairajkumar/cryptocurrencypricehistory
 
-# Dataset
+## Dataset
 - This dataset has one csv file for for some of the top crypto currencies in the market. 
 - Price history is available on daily basis starting from April 28, 2013.
 - Each csv file has the following information:
@@ -13,7 +14,7 @@ https://www.kaggle.com/sudalairajkumar/cryptocurrencypricehistory
 6. Volume : Volume of transactions on the given day
 7. Market Cap : Market capitalization in USD
 
-# Cryptocurrencies Available in the Dataset
+## Cryptocurrencies Available in the Dataset
 - Aave
 - BinanceCoin
 - Bitcoin 
@@ -37,3 +38,9 @@ https://www.kaggle.com/sudalairajkumar/cryptocurrencypricehistory
 - Uniswap
 - WrappedBitcoin
 - XRP
+
+# CoinAPI
+## Link
+https://www.coinapi.io/
+## Data
+Historical qu
