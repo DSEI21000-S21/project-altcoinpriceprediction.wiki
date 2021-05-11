@@ -1,0 +1,5 @@
+- A cryptocurrency is a form of digital asset based on a network that is distributed across a large number of computers. This decentralized structure allows them to exist outside the control of governments and central authorities.
+- The word “cryptocurrency” is derived from the encryption techniques which are used to secure the network.
+- Blockchains, which are organizational methods for ensuring the integrity of transactional data, are an essential component of many cryptocurrencies.
+- Many experts believe that blockchain and related technology will disrupt many industries, including finance and law. 
+- Cryptocurrencies face criticism for a number of reasons, including their use for illegal activities, exchange rate volatility, and vulnerabilities of the infrastructure underlying them. However, they also have been praised for their portability, divisibility, inflation resistance, and transparency.
